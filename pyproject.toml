@@ -1,0 +1,30 @@
+[project]
+name = "ninja-di"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "celery[redis]>=5.3.0",
+    "dishka>=1.9.1",
+    "django>=6.0.3",
+    "django-ninja>=1.6.2",
+    "django-ninja-jwt>=5.4.4",
+    "flower>=2.0.1",
+    "gunicorn>=21.2.0",
+    "pillow>=11.2.0",
+    "psycopg2-binary>=2.9.0",
+    "ruff>=0.15.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-django>=4.12.0",
+    "ipykernel>=7.2.0",
+]
+
+[tool.pytest.ini_options]
+# Вказуємо модуль налаштувань (в лапках!)
+DJANGO_SETTINGS_MODULE = "core.settings"
+# Передаємо формати файлів як список (в лапках і дужках!)
+python_files = ["tests.py", "test_*.py", "*_tests.py"]

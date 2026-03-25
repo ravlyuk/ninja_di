@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest notes/tests/test_api.py -v)",
+      "Bash(python3 -m pytest notes/tests/test_api.py -v)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(find . -name pytest -not -path */.*)",
+      "Bash(.venv/bin/pytest notes/tests/test_api.py -v)",
+      "Bash(.venv/bin/pytest notes/tests/test_api.py::test_create_note_uses_fake_email -v)",
+      "Bash(xargs ls:*)",
+      "Bash(find /Users/yerav/Documents/python_projects/ninja_di -not -path */.venv/* -not -path */__pycache__/* -not -path */.pytest_cache/* -not -path */.ruff_cache/* -maxdepth 3 -type f)",
+      "Bash(docker-compose logs:*)",
+      "Bash(python -c \"import django; import os; os.environ.setdefault\\(''DJANGO_SETTINGS_MODULE'', ''core.settings''\\); django.setup\\(\\); from django.conf import settings; print\\(''BROKER:'', settings.CELERY_BROKER_URL\\); print\\(''ALWAYS_EAGER:'', getattr\\(settings, ''CELERY_TASK_ALWAYS_EAGER'', ''NOT SET''\\)\\)\")",
+      "Bash(python3 -c \"import django; import os; os.environ.setdefault\\(''DJANGO_SETTINGS_MODULE'', ''core.settings''\\); django.setup\\(\\); from django.conf import settings; print\\(''BROKER:'', settings.CELERY_BROKER_URL\\); print\\(''ALWAYS_EAGER:'', getattr\\(settings, ''CELERY_TASK_ALWAYS_EAGER'', ''NOT SET''\\)\\)\")",
+      "Bash(uv run:*)",
+      "Bash(docker-compose exec:*)",
+      "Bash(redis-cli ping:*)"
+    ]
+  }
+}
